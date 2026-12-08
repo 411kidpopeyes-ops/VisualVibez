@@ -2,6 +2,6 @@
 // Supabase Dashboard > Project Settings > API.
 // Never put your service_role/secret key in this file.
 window.VISUALVIBEZ_CONFIG = {
-  supabaseUrl: "PASTE_YOUR_SUPABASE_PROJECT_URL_HERE",
-  supabaseAnonKey: "PASTE_YOUR_SUPABASE_ANON_KEY_HERE"
+  supabaseUrl: "https://vuphityjankuprolftmw.supabase.co/rest/v1/",
+  supabaseAnonKey: "sb_publishable_b3CFDBCreMpLT5Y3FqgQ_g_WL21_3k7"
 };
